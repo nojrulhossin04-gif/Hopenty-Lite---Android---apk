@@ -1,0 +1,7 @@
+{
+  "name": "Hopenity Lite",
+  "description": "Business management, inventory, sales, customers, suppliers, and financial reporting suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
